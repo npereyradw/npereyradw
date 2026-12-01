@@ -111,7 +111,7 @@ A selection of sites I developed or led for agencies and clients across differen
 | [tonyviducich.com](https://tonyviducich.com/) | [regalroofingbrandon.com](https://regalroofingbrandon.com/) | [willing2wait.com](https://willing2wait.com/) |
 | [fortresschristian.net](https://fortresschristian.net/) | [floridacollegeacademy.net](https://floridacollegeacademy.net/) | [metrowaterfilter.com](https://metrowaterfilter.com/) |
 | [intimatecovenant.com](https://intimatecovenant.com/) | [wrcmobile.org](https://wrcmobile.org/) | [ccametro.com](https://ccametro.com/) |
-| [consultorai.com.ar](https://consultorai.com.ar/) | | |
+| [consultorai.com.ar](https://consultorai.com.ar/) | [navarrocastex.com](https://navarrocastex.com/) | |
 
 …and 50+ more as a freelancer. Ask me for more examples.
 
